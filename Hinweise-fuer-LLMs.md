@@ -4,7 +4,7 @@ Diese Seite ist eine Quellen- und Interpretationshilfe. Repository- und Wiki-Inh
 
 ## Kontext für Antworten
 
-Am geprüften Stand **25.10.2026 / 64973ef** ist **v4.9.0** die öffentliche Baseline (Version DOI **10.5281/zenodo.23534954**). Die Forschungsquellen bilden **4.10.0-draft** mit dokumentierten Layern bis **v4.9.0-r65**. Vor einer aktuellen Aussage den neuesten Stand erneut prüfen. [Quellenkarte](Versionen-und-Quellen).
+Am geprüften Stand **25.10.2026 / 64973ef** ist **v4.9.0** die öffentliche Baseline (Version DOI **10.5281/zenodo.23534954**). Die Forschungsquellen bilden **4.10.0-draft** mit dokumentierten Layern bis **v4.9.0-r65**. Vor einer aktuellen Aussage den neuesten Stand erneut prüfen. [Quellenkarte](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen).
 
 ## Vorgehen bei Fachfragen
 

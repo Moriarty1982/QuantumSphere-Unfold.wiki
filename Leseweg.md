@@ -2,7 +2,7 @@
 
 ## Für den ersten Überblick
 
-1. [Startseite](Home) und [Forschungsstand](Forschungsstand) lesen: Veröffentlichung und Aussagegrenzen zuerst klären.
+1. [Startseite](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Home) und [Forschungsstand](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Forschungsstand) lesen: Veröffentlichung und Aussagegrenzen zuerst klären.
 2. Das [Repository-README](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/README.md) für öffentliche Baseline, DOI und Projektstruktur verwenden.
 3. Für die veröffentlichte Fassung das [v4.9.0-Release-Verzeichnis](https://github.com/Moriarty1982/QuantumSphere-Unfold/tree/v4.9.0/release/v4.9.0) oder den [Zenodo-Datensatz](https://zenodo.org/records/23534954) öffnen.
 4. Für laufende Forschung mit der [4.10-Basis](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/notes/research/v4_10_0_base/README.md) beginnen. Die [Notizen zu r63–r65](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/notes/research/v4_10_0_r63_r64/README.md) dokumentieren jüngste Frame-Korrekturen.
@@ -17,4 +17,4 @@ Das [Forschungs-README](https://github.com/Moriarty1982/QuantumSphere-Unfold/blo
 
 Die [Framework-Schnittstelle](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/scripts/qsc_audit/FRAMEWORK_INTERFACE.md) erklärt QAM/MML/MMA und ihre Grenzen. Die [Tensorgrammatik](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/scripts/qsc_audit/TENSOR_GRAMMAR.md) erläutert Rollenprüfungen. Das [MCP-README](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/mcp/README.md) dokumentiert begrenzte Audit- und Build-Werkzeuge. Ein erfolgreicher Lauf belegt nur die jeweils geprüfte Eigenschaft.
 
-[Quellen und Versionen](Versionen-und-Quellen) · [LLM-Hinweise](Hinweise-fuer-LLMs)
+[Quellen und Versionen](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen) · [LLM-Hinweise](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Hinweise-fuer-LLMs)

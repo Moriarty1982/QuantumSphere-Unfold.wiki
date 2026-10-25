@@ -1,6 +1,6 @@
 # Forschungsstand
 
-**Quellenstand: 25.10.2026, Commit 64973ef.** Diese Seite fasst dokumentierte Statusaussagen zusammen; sie ist kein neuer Beweisaudit. [Quellenkarte](Versionen-und-Quellen).
+**Quellenstand: 25.10.2026, Commit 64973ef.** Diese Seite fasst dokumentierte Statusaussagen zusammen; sie ist kein neuer Beweisaudit. [Quellenkarte](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen).
 
 ## Bedingte Ergebnisse
 

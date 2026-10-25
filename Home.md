@@ -6,12 +6,12 @@ Dieses Wiki erschließt den **Quantum Sphaera Companion**: ein strukturorientier
 
 ## Einstieg
 
-- [Leseweg](Leseweg): Wo anfangen und welche Quellen anschließend lesen?
-- [Versionen und Quellen](Versionen-und-Quellen): Veröffentlichung, Arbeitsstand und historische Unterlagen unterscheiden.
-- [Forschungsstand](Forschungsstand): Bedingte Ergebnisse, jüngste Korrekturen und offene Pflichten.
-- [Begriffe](Begriffe): Readouts, Guards, Residuen und QAM/MML/MMA.
-- [Hinweise für LLMs](Hinweise-fuer-LLMs): Quellengebundene Antworten und Versionsdisziplin.
-- [Wiki-Pflege](Wiki-Pflege): Wie diese Übersicht aktualisiert wird.
+- [Leseweg](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Leseweg): Wo anfangen und welche Quellen anschließend lesen?
+- [Versionen und Quellen](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen): Veröffentlichung, Arbeitsstand und historische Unterlagen unterscheiden.
+- [Forschungsstand](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Forschungsstand): Bedingte Ergebnisse, jüngste Korrekturen und offene Pflichten.
+- [Begriffe](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Begriffe): Readouts, Guards, Residuen und QAM/MML/MMA.
+- [Hinweise für LLMs](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Hinweise-fuer-LLMs): Quellengebundene Antworten und Versionsdisziplin.
+- [Wiki-Pflege](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Wiki-Pflege): Wie diese Übersicht aktualisiert wird.
 
 ## Veröffentlichung und Reichweite
 
