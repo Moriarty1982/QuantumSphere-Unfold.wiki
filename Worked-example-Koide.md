@@ -18,7 +18,7 @@ What additional structure would force $K=\frac23$?
 
 For $x=(1,2,3)$, the average is $A=2$. Let $u=(2,2,2)$ and $d=(-1,0,1)$. Then $x=u+d$. Since the entries of d sum to zero, $u$ and $d$ are orthogonal.
 
-Thus $\|x\|^2=\|u\|^2+\|d\|^2=12+2=14$. The entries sum to 6, giving $K=\frac{14}{36}=\frac{7}{18}$.
+Thus $\lVert x\rVert^2=\lVert u\rVert^2+\lVert d\rVert^2=12+2=14$. The entries sum to 6, giving $K=\frac{14}{36}=\frac{7}{18}$.
 
 ## Step 3: Identify what symmetry preserves
 
@@ -26,16 +26,16 @@ Cyclic permutation gives $(2,3,1)$ or $(3,1,2)$. The sum and sum of squares stay
 
 ## Step 4: Find the extra condition
 
-In general $u=A(1,1,1)$, so $\|u\|^2=3A^2$ and $\left(\sum_i x_i\right)^2=9A^2$. Therefore:
+In general $u=A(1,1,1)$, so $\lVert u\rVert^2=3A^2$ and $\left(\sum_i x_i\right)^2=9A^2$. Therefore:
 
 $$
-K=\frac13+\frac{\|d\|^2}{9A^2}.
+K=\frac13+\frac{\lVert d\rVert^2}{9A^2}.
 $$
 
 The required condition is therefore:
 
 $$
-K=\frac23\quad\Longleftrightarrow\quad\|d\|^2=3A^2=\|u\|^2.
+K=\frac23\quad\Longleftrightarrow\quad\lVert d\rVert^2=3A^2=\lVert u\rVert^2.
 $$
 
 The average and deviation components must have equal squared norms.

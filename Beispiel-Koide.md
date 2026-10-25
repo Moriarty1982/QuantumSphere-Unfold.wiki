@@ -18,7 +18,7 @@ Die Frage lautet: Welche zusätzliche Struktur erzwingt $K=\frac23$?
 
 Für $x=(1,2,3)$ ist der Mittelwert $A=2$. Der gemeinsame Anteil ist $u=(2,2,2)$; die Abweichung $d=(-1,0,1)$. Es gilt $x=u+d$. Weil die Einträge von $d$ zusammen null ergeben, stehen $u$ und $d$ senkrecht aufeinander.
 
-Daher gilt $\|x\|^2=\|u\|^2+\|d\|^2=12+2=14$. Die Summe der Einträge ist 6, also $K=\frac{14}{36}=\frac{7}{18}$.
+Daher gilt $\lVert x\rVert^2=\lVert u\rVert^2+\lVert d\rVert^2=12+2=14$. Die Summe der Einträge ist 6, also $K=\frac{14}{36}=\frac{7}{18}$.
 
 ## Schritt 3: Was erhält die Symmetrie?
 
@@ -26,16 +26,16 @@ Zyklisches Vertauschen ergibt $(2,3,1)$ oder $(3,1,2)$. Quadratsumme und Summe b
 
 ## Schritt 4: Die fehlende Bedingung bestimmen
 
-Allgemein ist $u=A(1,1,1)$, also $\|u\|^2=3A^2$ und $\left(\sum_i x_i\right)^2=9A^2$. Daraus folgt:
+Allgemein ist $u=A(1,1,1)$, also $\lVert u\rVert^2=3A^2$ und $\left(\sum_i x_i\right)^2=9A^2$. Daraus folgt:
 
 $$
-K=\frac13+\frac{\|d\|^2}{9A^2}.
+K=\frac13+\frac{\lVert d\rVert^2}{9A^2}.
 $$
 
 Die gesuchte Bedingung lautet also:
 
 $$
-K=\frac23\quad\Longleftrightarrow\quad\|d\|^2=3A^2=\|u\|^2.
+K=\frac23\quad\Longleftrightarrow\quad\lVert d\rVert^2=3A^2=\lVert u\rVert^2.
 $$
 
 Gemeinsamer Anteil und Abweichung müssen dieselbe quadrierte Norm haben.
