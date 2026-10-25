@@ -6,7 +6,7 @@ Dieses Wiki erschließt den **Quantum Sphaera Companion**: ein strukturorientier
 
 ## Einstieg
 
-- **[Schritt für Schritt durch das Dokument](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Dokumentfuehrer):** acht Lernstationen von der Grundidee bis zur Dynamik, mit Fundstellen, Kontrollfragen und Rechenbeispiel.
+- **[Schritt für Schritt durch das Dokument](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Dokumentfuehrer):** ein gemeinsamer Leseweg für Menschen und LLMs: acht verständliche Lernstationen mit gesetzten Formeln, Rechenbeispiel und gesonderten Anmerkungen zur Quellenprüfung.
 - **[English reader entry](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/English):** English guide and worked example; Deutsch bleibt die redaktionelle Hauptfassung.
 - [Leseweg](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Leseweg): Wo anfangen und welche Quellen anschließend lesen?
 - [Versionen und Quellen](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen): Veröffentlichung, Arbeitsstand und historische Unterlagen unterscheiden.

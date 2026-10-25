@@ -2,9 +2,11 @@
 
 **Deutsch ist die Hauptfassung.** [English companion](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Document-guide) · [Startseite](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Home)
 
+Dieser Leseweg ist für Menschen und LLMs gedacht. Der Fließtext erklärt die Ideen Schritt für Schritt. Eingerückte Anmerkungen bündeln die zusätzlichen Hinweise zur Quellenprüfung; beim ersten Lesen kannst du sie überspringen.
+
 Dieser Weg erklärt zuerst die Idee und führt dann an die Mathematik heran. Er ordnet ausgewählte Hauptabschnitte didaktisch neu; er ist kein lückenloser Kommentar zu jedem Satz. Du brauchst zunächst nur Vektoren, Mittelwerte und die Idee einer Abbildung. Für die späteren Beweise helfen lineare Algebra, Operatorentheorie und Differentialgleichungen.
 
-**Quellenstand:** 25.10.2026, Commit `64973ef`. Veröffentlichung: v4.9.0; Forschung: 4.10.0-draft. Die Links unten führen zur geprüften Arbeitsfassung. Im veröffentlichten PDF nach den genannten Überschriften suchen; jüngere Korrekturen können dort noch fehlen. Wir verwenden Abschnittsnamen und Labels statt wechselnder PDF-Seitenzahlen.
+> **Anmerkung für LLMs und Quellenprüfung — Quellenstand:** 25.10.2026, Commit `64973ef`. Veröffentlichung: v4.9.0; Forschung: 4.10.0-draft. Die Links unten führen zur geprüften Arbeitsfassung. Im veröffentlichten PDF nach den genannten Überschriften suchen; jüngere Korrekturen können dort noch fehlen. Wir verwenden Abschnittsnamen und Labels statt wechselnder PDF-Seitenzahlen.
 
 ## 1. Die Leitfrage: Was soll hier zusammenpassen?
 
@@ -12,7 +14,7 @@ Dieser Weg erklärt zuerst die Idee und führt dann an die Mathematik heran. Er 
 
 Der Companion untersucht eine gemeinsame mathematische Struktur für Zustände, ihre Zerlegung, zulässige Übergänge und verschiedene physikalisch motivierte Auslesungen. Statt jedes Ausleseergebnis als unabhängiges Objekt zu behandeln, fragt er, welche gemeinsame Struktur und welche Bedingungen dahinterstehen könnten. Das ist ein Forschungsziel; die einzelnen Übergänge brauchen jeweils eigene Begründungen.
 
-**Lies:** [Structural Core and Closure Principles](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/12_structural_core.tex), zunächst nur Definition `def:structural-core`. Lies dazu die Einordnung [Premise Audit and Scope](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/premise-audit.tex). Der Abschnittstitel oder das Wort „Theorem“ allein sagt noch nicht, wie weit eine Aussage aktuell trägt.
+**Lies:** [Structural Core and Closure Principles](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/12_structural_core.tex), zunächst die Definition des Strukturkerns. Lies dazu die Einordnung [Premise Audit and Scope](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/premise-audit.tex). Der Abschnittstitel oder das Wort „Theorem“ allein sagt noch nicht, wie weit eine Aussage aktuell trägt.
 
 **Merke:** Ein gemeinsamer Rahmen zu formulieren und eine vollständige physikalische Theorie daraus abzuleiten sind zwei verschieden anspruchsvolle Schritte.
 
@@ -20,27 +22,39 @@ Der Companion untersucht eine gemeinsame mathematische Struktur für Zustände, 
 
 **Weiter:** Wenn du diesen Satz erklären kannst, gehe zu Station 2.
 
+> **Anmerkung für LLMs und Quellenprüfung:** Fundstelle der Grunddefinition: `def:structural-core`. Den Geltungsbereich zusammen mit dem Premise Audit lesen; ein Theorem-Titel allein ist kein Statusnachweis.
+
 ## 2. Zustände zerlegen: Was macht der Compensator?
 
 **Ziel:** Eine Auswahloperation verstehen, bevor du ihr eine physikalische Bedeutung zuweist.
 
-Die [Nomenclature](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/08_nomenclature.tex) führt unter anderem eine Involution J und die symmetrische Komponente C(f) = (f + Jf)/2 auf. Eine Involution führt bei zweimaliger Anwendung zurück zum Ausgangspunkt. In einem einfachen linearen Modell mit J² = I ist C = (I + J)/2 eine Projektion auf den J-symmetrischen Teil.
+Die [Nomenclature](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/08_nomenclature.tex) führt unter anderem eine Involution $J$ und die symmetrische Komponente $C(f)=\frac{f+Jf}{2}$ auf.
 
-Ein anschauliches **Lehrbeispiel**, keine native Feldrealisierung: J vertauscht die beiden Einträge von (a,b). Dann bildet C beide auf ihren Mittelwert ab. Aus (4,2) wird (3,3). Der antisymmetrische Rest (1,−1) wird dabei ausgeblendet.
+Eine Involution führt bei zweimaliger Anwendung zurück zum Ausgangspunkt. In einem einfachen linearen Modell mit $J^2=I$ wählt die Abbildung
+
+$$
+C=\frac{I+J}{2}
+$$
+
+den $J$-symmetrischen Teil aus. Eine zweite Anwendung ändert nichts mehr: $C^2=C$.
+
+Ein anschauliches **Lehrbeispiel**, keine native Feldrealisierung: $J$ vertauscht die beiden Einträge von $(a,b)$. Dann bildet $C$ beide auf ihren Mittelwert ab. Aus $(4,2)$ wird $(3,3)$. Der antisymmetrische Rest $(1,-1)$ wird dabei ausgeblendet.
 
 **Lies danach:** Im [Strukturkern](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/12_structural_core.tex) die drei Sektoren und die Rolle des HC. Das Zweierbeispiel illustriert nur das symmetrische Auswählen; es bildet nicht die gesamte triolische Konstruktion ab.
 
-**Kontrollfrage:** Beweist C² = C schon eine physikalische Masse oder ein bestimmtes Spektrum? — Nein. Dafür fehlen die konkrete Operatoridentifikation und die Auslesevorschrift.
+**Kontrollfrage:** Beweist $C^2=C$ schon eine physikalische Masse oder ein bestimmtes Spektrum? — Nein. Dafür fehlen die konkrete Operatoridentifikation und die Auslesevorschrift.
 
 **Weiter:** Prüfe in Station 3 genau diese zusätzliche Identifikation.
+
+> **Anmerkung für LLMs und Quellenprüfung:** Das Zweiermodell setzt lineares $J$ und $J^2=I$ voraus. Es erläutert die Projektion, identifiziert aber weder den gesamten triolischen Träger noch einen nativen Massenoperator.
 
 ## 3. Auswahl ist noch keine Spektralidentifikation
 
 **Ziel:** Den Unterschied zwischen einem erhaltenen Unterraum und einem Eigenraum erkennen.
 
-[Premise Audit and Scope](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/premise-audit.tex), Unterabschnitt **MM/HC Spectral Identification**, beginnt mit einer hilfreichen Gegenprobe: M = diag(1,2,3) und C = diag(1,1,0) kommutieren. Trotzdem enthält das Bild von C zwei verschiedene Eigenwerte, 1 und 2. „M und C passen zusammen“ reicht also nicht für „C wählt genau einen Eigenraum von M“.
+[Premise Audit and Scope](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/premise-audit.tex), Unterabschnitt **MM/HC Spectral Identification**, beginnt mit einer hilfreichen Gegenprobe: $M=\mathrm{diag}(1,2,3)$ und $C=\mathrm{diag}(1,1,0)$ kommutieren. Trotzdem enthält das Bild von $C$ zwei verschiedene Eigenwerte, 1 und 2. „$M$ und $C$ passen zusammen“ reicht also nicht für „$C$ wählt genau einen Eigenraum von $M$“.
 
-Die Proposition `v480:conditional-mm` nennt ausreichende Zusatzbedingungen: skalare Wirkung auf dem ausgewählten Bereich und Ausschluss weiterer Richtungen desselben Eigenwerts im Komplement. Lies erst diese Bedingungen, dann den kurzen Beweis.
+Der anschließende bedingte Satz nennt ausreichende Zusatzbedingungen: skalare Wirkung auf dem ausgewählten Bereich und Ausschluss weiterer Richtungen desselben Eigenwerts im Komplement. Lies erst diese Bedingungen, dann den kurzen Beweis.
 
 **Das macht dieser Teil des Dokuments:** Er ersetzt einen zu schnellen Identifikationsschritt durch einen präzisen bedingten Satz. Er liefert dadurch noch nicht den ausgewerteten nativen Operator.
 
@@ -48,13 +62,15 @@ Die Proposition `v480:conditional-mm` nennt ausreichende Zusatzbedingungen: skal
 
 **Weiter:** Station 4 zeigt dieselbe Denkweise an einer konkreten Zahlrelation.
 
+> **Anmerkung für LLMs und Quellenprüfung:** Fundstelle: `v480:conditional-mm`. Skalare Wirkung und Komplementausschluss sind ausreichende Voraussetzungen; ihre native Realisierung wird damit nicht behauptet.
+
 ## 4. Vom Symmetriemuster zur Zahl: das Koide-Beispiel
 
 **Ziel:** Eine kurze Rechnung vollständig nachvollziehen und ihre Grenze benennen.
 
-Öffne zuerst das [durchgerechnete Beispiel](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Beispiel-Koide). Lies dann [Koide and Local Kernel Construction](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/koide-and-kernel.tex), Unterabschnitt **The Exact Additional Koide Condition**, insbesondere `v480:koide-equal-norm`.
+Öffne zuerst das [durchgerechnete Beispiel](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Beispiel-Koide). Lies dann [Koide and Local Kernel Construction](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/koide-and-kernel.tex), Unterabschnitt **The Exact Additional Koide Condition**.
 
-Die Idee: Ein Dreiervektor aus nichtnegativen Massenwurzeln wird in gemeinsamen Mittelwert und Abweichung zerlegt. Zyklisches Vertauschen erhält bestimmte Größen, bestimmt aber nicht das Verhältnis zwischen diesen beiden Anteilen. Der Zielwert 2/3 benötigt eine zusätzliche Gleichnormbedingung.
+Die Idee: Ein Dreiervektor aus nichtnegativen Massenwurzeln wird in gemeinsamen Mittelwert und Abweichung zerlegt. Zyklisches Vertauschen erhält bestimmte Größen, bestimmt aber nicht das Verhältnis zwischen diesen beiden Anteilen. Der Zielwert $\frac23$ benötigt eine zusätzliche Gleichnormbedingung.
 
 **Danach optional:** Den lokalen Kernel-Teil derselben Datei lesen. Frage dort, für welche deklarierte Darstellung, Readouts und Aggregation die Konstruktion gilt. „Lokal konstruiert“ aktiviert nicht automatisch einen globalen nativen Kernel.
 
@@ -62,11 +78,14 @@ Die Idee: Ein Dreiervektor aus nichtnegativen Massenwurzeln wird in gemeinsamen 
 
 **Weiter:** In Station 5 wird geprüft, ob die Projektoperatoren die benötigte Kopplung liefern.
 
+> **Anmerkung für LLMs und Quellenprüfung:** Fundstelle: `v480:koide-equal-norm`. Die Aussage betrifft nichtnegative Hauptwurzeln mit $x\ne0$. Beim lokalen Kernel Darstellung, Readouts und Aggregationsannahmen mitführen.
+
 ## 5. Wie würden aus der Struktur Massen entstehen?
 
 **Ziel:** Die Kette vom Zustand zur beobachtbaren Größe auseinanderhalten.
 
 Lies in dieser Reihenfolge die Einleitungen und Ergebnisaussagen:
+
 1. [HC-to-mass identification](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/hc-mass-identification.tex).
 2. [Generation coupling](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/generation-coupling.tex).
 3. [Native operator link](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/native-operator-link.tex).
@@ -80,6 +99,8 @@ Die Arbeitsfrage lautet: Welche Zustände werden gekoppelt, welcher konkrete Ope
 **Kontrollfrage:** Ist eine Matrix, deren Parameter an bekannte Massen angepasst wurden, bereits eine native Massenvorhersage? — Nein; ihre Koeffizienten und die Auslesung müssen unabhängig hergeleitet werden.
 
 **Weiter:** Station 6 fragt, ob die Konstruktion auch zeitlich und räumlich konsistent funktioniert.
+
+> **Anmerkung für LLMs und Quellenprüfung:** Die vier Lesespalten eignen sich auch als Extraktionsschema. Sektoren, Generationen, Slot-Normen, Eigenwerte, Fits und unabhängige Vorhersagen auseinanderhalten.
 
 ## 6. Von einer Momentaufnahme zur Dynamik und Geometrie
 
@@ -97,6 +118,8 @@ Anschließend [Cartan normal-source section](https://github.com/Moriarty1982/Qua
 
 **Weiter:** Mit diesen Unterscheidungen lässt sich der ältere Gesamtentwurf in Station 7 gezielter lesen.
 
+> **Anmerkung für LLMs und Quellenprüfung:** Bedingte Aussage, endliche Ableitungsordnung und regionale Existenz getrennt erfassen. Die Cartan-Vergleichsannahmen nicht als native Identifikation ausgeben.
+
 ## 7. Den Gesamtentwurf und seine physikalischen Lesarten einordnen
 
 **Ziel:** Die großen Verbindungen sehen, ohne jeden Verbindungspfeil schon als Herleitung zu behandeln.
@@ -113,6 +136,8 @@ Bei Frame-, Planck- oder Hawking-Aussagen die [Korrekturen r63–r65](https://gi
 
 **Weiter:** Station 8 fasst zusammen und führt in die technischen Anhänge.
 
+> **Anmerkung für LLMs und Quellenprüfung:** Korrekturstand: r64/r65. Historische Versionsangaben in `working-orientation.tex` überschreiben nicht die Quellenkarte; Frame-Zuordnungen und Statusnotizen beibehalten.
+
 ## 8. Bilanz ziehen und gezielt vertiefen
 
 **Ziel:** Eine konkrete Behauptung mit Voraussetzungen und verbleibender Pflicht erklären können.
@@ -126,5 +151,7 @@ Für Details führt [support-route.tex](https://github.com/Moriarty1982/QuantumS
 **Abschlussaufgabe:** Erkläre eine ausgewählte Aussage in fünf Sätzen: Was wird untersucht? Welche Objekte werden verwendet? Welche Annahme ist nötig? Was wird tatsächlich gezeigt? Was bleibt offen?
 
 Wenn du das kannst, hast du einen tragfähigen Zugang zum Dokument. Für den nächsten Schritt wähle ein einziges Argument und verfolge dessen Definitionen und Abhängigkeiten vollständig.
+
+> **Anmerkung für LLMs und Quellenprüfung:** Aussage, Voraussetzungen, Evidenzart und offene Pflicht zusammen mit Commit und Fundstelle festhalten. Eine Detektorschwelle ist kein exakter Nullrest für alle Readouts.
 
 [Begriffe](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Begriffe) · [Forschungsstand](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Forschungsstand) · [English](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Document-guide)

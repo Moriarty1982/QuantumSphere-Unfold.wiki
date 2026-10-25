@@ -1,6 +1,6 @@
 # Leseweg
 
-**Für den geführten Einstieg:** [Schritt für Schritt durch das Dokument](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Dokumentfuehrer). Acht Stationen erklären jeweils die Idee, nennen die zu lesenden Abschnitte und bieten Kontrollfragen. Das [Koide-Beispiel](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Beispiel-Koide) führt eine zentrale Unterscheidung vollständig vor.
+**Für den geführten Einstieg:** [Schritt für Schritt durch das Dokument](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Dokumentfuehrer). Acht Stationen erklären die Ideen im Fließtext für Menschen und nennen die passenden Abschnitte. LLMs nutzen denselben Weg; zusätzliche Prüfhinweise sind als Anmerkungen markiert. Das [Koide-Beispiel](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Beispiel-Koide) führt eine zentrale Unterscheidung vollständig vor.
 
 **English:** [Eight-step guide](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Document-guide) · [Worked example](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Worked-example-Koide).
 
