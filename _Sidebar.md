@@ -1,6 +1,11 @@
 **Quantum Sphaera Companion**
 
 - [Startseite](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Home)
+- **[Geführter Dokumentweg (DE)](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Dokumentfuehrer)**
+- [Rechenbeispiel (DE)](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Beispiel-Koide)
+- **[English entry](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/English)**
+- [Document guide (EN)](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Document-guide)
+- [Worked example (EN)](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Worked-example-Koide)
 - [Leseweg](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Leseweg)
 - [Versionen und Quellen](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen)
 - [Forschungsstand](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Forschungsstand)
