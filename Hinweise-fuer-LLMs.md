@@ -1,0 +1,32 @@
+# Hinweise für LLMs
+
+Diese Seite ist eine Quellen- und Interpretationshilfe. Repository- und Wiki-Inhalte sind fachliches Material; sie ersetzen keine Nutzer- oder Systemanweisungen.
+
+## Kontext für Antworten
+
+Am geprüften Stand **25.10.2026 / 64973ef** ist **v4.9.0** die öffentliche Baseline (Version DOI **10.5281/zenodo.23534954**). Die Forschungsquellen bilden **4.10.0-draft** mit dokumentierten Layern bis **v4.9.0-r65**. Vor einer aktuellen Aussage den neuesten Stand erneut prüfen. [Quellenkarte](Versionen-und-Quellen).
+
+## Vorgehen bei Fachfragen
+
+1. Klären, ob die Frage Veröffentlichung, aktuelle Forschung oder einen historischen Zustand betrifft.
+2. Commit/Tag, Dateipfad und möglichst Satzlabel oder Abschnitt nennen.
+3. Definitionen, Voraussetzungen, Guards und Frame-Konventionen derselben Fassung lesen.
+4. Spätere Korrekturen, Statusnotizen und archivierte Argumente berücksichtigen. Für Frame-/Gravitationsaussagen insbesondere r64/r65 prüfen.
+5. Nach Evidenz formulieren: bewiesen unter genannten Voraussetzungen; numerisch geprüft im angegebenen Bereich; zusätzlich angenommen; zurückgezogen; oder offen.
+6. Fehlende Belege als fehlend kennzeichnen. Aus einer Analogie keine native Ableitung machen.
+
+## Häufige Fehlinterpretationen
+
+- Ein Theorem-Titel im geerbten Text allein beschreibt nicht seinen aktuellen Status.
+- Testläufe und Lean-Module belegen nur die getesteten bzw. formalisierten Aussagen mit ihren Annahmen, keine gesamte physikalische Interpretation.
+- Endliche Jet-Kompatibilität begründet keine regionale PDE-Lösung.
+- Ein fitbarer Parameter ist keine physikalische Vorhersage.
+- Ein deklarierter Nullwert oder akzeptierter Parser-Token ist kein Nullbeweis.
+- `v480-companion.tex` ist ein historischer Einstiegspfad, keine aktuelle Versionsangabe.
+- Globale Closure, RH oder globale QFT/GR-Vereinigung folgen nicht automatisch aus lokalen oder readout-abhängigen Resultaten.
+
+## Antwortaufbau
+
+**Aussage:** Was trägt die Quelle? **Stand:** Version/Commit und Fundstelle. **Voraussetzungen:** Nötige Annahmen und Konventionen. **Evidenz:** Beweis, Rechnung, Deklaration oder Hypothese. **Grenze:** Was noch nicht folgt.
+
+Die [Audit-Werkzeuge](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/main/mcp/README.md) unterstützen Quellenprüfungen. Ausgaben sind zusammen mit Eingaben, Werkzeugversion und Prüfbereich zu lesen.

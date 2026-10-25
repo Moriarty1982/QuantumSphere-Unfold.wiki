@@ -1,1 +1,22 @@
-Welcome to the QuantumSphere-Unfold wiki!
+# Quantum Sphaera Companion
+
+Dieses Wiki erschließt den **Quantum Sphaera Companion**: ein strukturorientiertes mathematisches Forschungsprojekt mit lokalen, bedingten und readout-abhängigen Aussagen. Es bietet Menschen und LLMs einen Einstieg, eine Quellenkarte und benannte Aussagegrenzen.
+
+**Stand: 25. Oktober 2026.** Öffentliche Baseline: **v4.9.0 vom 21. Oktober 2026**. Aktuelle Forschung: **4.10.0-draft**, zuletzt dokumentierte Layer **v4.9.0-r65**. Layerbezeichnung und Arbeitsversion sind unterschiedliche Kennzeichnungen.
+
+## Einstieg
+
+- [Leseweg](Leseweg): Wo anfangen und welche Quellen anschließend lesen?
+- [Versionen und Quellen](Versionen-und-Quellen): Veröffentlichung, Arbeitsstand und historische Unterlagen unterscheiden.
+- [Forschungsstand](Forschungsstand): Bedingte Ergebnisse, jüngste Korrekturen und offene Pflichten.
+- [Begriffe](Begriffe): Readouts, Guards, Residuen und QAM/MML/MMA.
+- [Hinweise für LLMs](Hinweise-fuer-LLMs): Quellengebundene Antworten und Versionsdisziplin.
+- [Wiki-Pflege](Wiki-Pflege): Wie diese Übersicht aktualisiert wird.
+
+## Veröffentlichung und Reichweite
+
+[Zenodo v4.9.0](https://zenodo.org/records/23534954) · [Version DOI](https://doi.org/10.5281/zenodo.23534954) · [Concept DOI](https://doi.org/10.5281/zenodo.19210728) · [Repository](https://github.com/Moriarty1982/QuantumSphere-Unfold)
+
+Der Companion beansprucht laut Repository-README keinen peer-reviewten Beweis globaler physikalischer Closure, globaler All-Readout-Terminalität, der Riemannschen Vermutung oder einer globalen QFT/GR-Vereinigung. Bedingte Sätze, endliche Rechnungen, deklarative Prüfungen und physikalische Identifikation sind getrennt zu beurteilen.
+
+Dieses Wiki ist eine redaktionelle Orientierung. Für mathematische Aussagen gelten die genaue Quellstelle, ihre Voraussetzungen und die zum betrachteten Stand gehörenden Korrekturen. Quellenbasis dieser Erstfassung: [Commit 64973ef](https://github.com/Moriarty1982/QuantumSphere-Unfold/tree/64973efe8409cfd2ae985fbbd17b4ebc95845780).
