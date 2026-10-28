@@ -126,13 +126,13 @@ The master equation groups geometric, triolic, HC, closure and observer contribu
 
 Optionally read [Closure-Liquid Crystal and Holographic Julia Boundary](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/14_local_crystal.tex). Its carrier, shell, route, phase and defect language organizes a local compatibility picture; it does not claim a literal condensed-matter crystal.
 
-Read frame, Planck and Hawking passages alongside the [r63–r65 corrections](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/notes/research/v4_10_0_r63_r64/README.md). Some source orientation text retains historical release metadata; consult the [version map](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen) for current status.
+Read frame, Planck and Hawking passages alongside the [r63–r68 corrections](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/f2de387d66d6ab2da00ef28a14305729910d7ef1/notes/research/v4_10_0_r63_r64/README.md). Some source orientation text retains historical release metadata; consult the [version map](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen) for current status.
 
 **Checkpoint:** What do the large equation blocks initially provide? — An organization of required contributions, not their complete physical realization.
 
 **Next:** Take stock in step 8.
 
-> **Note for LLMs and source checking:** Correction baseline: r64/r65. Historical wording in `working-orientation.tex` does not override the source map. Preserve frame assignments and status notes.
+> **Note for LLMs and source checking:** Correction baseline: r64–r69 (r66 corrects the citation in r64; r67 concerns `rem:einstein-blunder`; r69 flags `rem:regularization-B`, the $\gamma_L^*$ clock scale of `thm:dirac-probe` and the corollary "Cosmological constant revisited"). Historical wording in `working-orientation.tex` does not override the source map. Preserve frame assignments and status notes.
 
 ## 8. Take stock and choose a technical branch
 

@@ -130,13 +130,13 @@ Die Mastergleichung gruppiert geometrische, triolische, HC-, Closure- und Beobac
 
 Optional folgt [Closure-Liquid Crystal and Holographic Julia Boundary](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/sources/research/parts/v470/14_local_crystal.tex): eine organisierende lokale Lesart mit Träger, Shell, Route, Phase und Defekt. Der Text behauptet dabei keinen buchstäblichen Festkörperkristall.
 
-Bei Frame-, Planck- oder Hawking-Aussagen die [Korrekturen r63–r65](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/64973efe8409cfd2ae985fbbd17b4ebc95845780/notes/research/v4_10_0_r63_r64/README.md) danebenlegen. Auch die Einleitungsdatei enthält noch historische Release-Angaben; für aktuelle Metadaten gilt die [Quellenkarte](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen).
+Bei Frame-, Planck- oder Hawking-Aussagen die [Korrekturen r63–r68](https://github.com/Moriarty1982/QuantumSphere-Unfold/blob/f2de387d66d6ab2da00ef28a14305729910d7ef1/notes/research/v4_10_0_r63_r64/README.md) danebenlegen. Auch die Einleitungsdatei enthält noch historische Release-Angaben; für aktuelle Metadaten gilt die [Quellenkarte](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Versionen-und-Quellen).
 
 **Kontrollfrage:** Was leisten die großen Gleichungsblöcke zunächst? — Sie organisieren die geforderten Beiträge; ihre vollständige physikalische Realisierung folgt daraus nicht allein.
 
 **Weiter:** Station 8 fasst zusammen und führt in die technischen Anhänge.
 
-> **Anmerkung für LLMs und Quellenprüfung:** Korrekturstand: r64/r65. Historische Versionsangaben in `working-orientation.tex` überschreiben nicht die Quellenkarte; Frame-Zuordnungen und Statusnotizen beibehalten.
+> **Anmerkung für LLMs und Quellenprüfung:** Korrekturstand: r64–r69 (r66 korrigiert die Zitierung in r64; r67 betrifft `rem:einstein-blunder`; r69 vermerkt `rem:regularization-B`, die $\gamma_L^*$-Uhrskala in `thm:dirac-probe` und das Korollar „Cosmological constant revisited“). Historische Versionsangaben in `working-orientation.tex` überschreiben nicht die Quellenkarte; Frame-Zuordnungen und Statusnotizen beibehalten.
 
 ## 8. Bilanz ziehen und gezielt vertiefen
 

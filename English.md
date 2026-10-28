@@ -9,7 +9,7 @@
 - [Research status, German](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Forschungsstand).
 - [LLM source-reading advice, German](https://github.com/Moriarty1982/QuantumSphere-Unfold/wiki/Hinweise-fuer-LLMs).
 
-**Snapshot:** 25 October 2026, [main repository commit 64973ef](https://github.com/Moriarty1982/QuantumSphere-Unfold/tree/64973efe8409cfd2ae985fbbd17b4ebc95845780). Published baseline: **v4.9.0**, 21 October 2026, [Version DOI 10.5281/zenodo.23534954](https://doi.org/10.5281/zenodo.23534954). Research working version: **4.10.0-draft**, documented layers through **v4.9.0-r65**.
+**Snapshot:** 28 October 2026, [main repository commit b12adf5](https://github.com/Moriarty1982/QuantumSphere-Unfold/tree/b12adf5fc0a69d32e0405b78dfb505c3b9bbea44). Published baseline: **v4.9.0**, 21 October 2026, [Version DOI 10.5281/zenodo.23534954](https://doi.org/10.5281/zenodo.23534954). Research working version: **4.10.0-draft**, documented layers through **v4.9.0-r69**.
 
 The Companion investigates a structure-first framework with conditional, local and readout-dependent results. The repository does not present a peer-reviewed proof of global physical closure, global all-readout terminality, the Riemann Hypothesis or global QFT/GR unification. Each result must be read with its assumptions, corrections and remaining obligations.
 
